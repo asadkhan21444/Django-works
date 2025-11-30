@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Form</title>
+    <style>
+        .errorlist {
+            color: red;
+            list-style: none;
+            padding: 0;
+        }
+        .form-field {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <form action="" method="post">
+        {% csrf_token %}
+        
+        <!-- Display form-wide errors -->
+        {% if form.non_field_errors %}
+            <div class="errors">
+                {{ form.non_field_errors }}
+            </div>
+        {% endif %}
+        
+        <!-- Better way to render the checkbox field -->
+        <div class="form-field">
+            {{ form.is_p.errors }}
+            <label for="{{ form.is_p.id_for_label }}">
+                {{ form.is_p }} {{ form.is_p.label }}
+            </label>
+        </div>
+        
+       
+    </form>
+
+    <!-- Alternative: Let Django render the entire form -->
+   
+    <form action="" method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <input type="submit" value="Submit">
+    </form>
+
+</body>
+</html>

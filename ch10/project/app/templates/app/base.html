@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+    <link rel="stylesheet" href="{% static "app/css/style.css" %}">
+    {% block title %} {% endblock title %}
+</head>
+<body>
+    
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Asperiores voluptatum nostrum repellat voluptate non possimus. Sunt beatae similique ex. Sint!</p>
+     <h2>this index page</h2>
+     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam, earum.</p>   
+    {% block content %}{% endblock content %}
+    {% block about  %}{% endblock about   %}
+
+    {% block Footer %} this is the Footer {% endblock Footer %}
+</body>
+</html>

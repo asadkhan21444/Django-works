@@ -1,0 +1,22 @@
+{% extends "app/base.html" %}
+
+{% block left-content %}
+<form method="POST" enctype="multipart/form-data">
+    {% csrf_token %}
+    {% if form.nin_field_error %}
+    {% for error in form.nin_field_error %}
+    <p class="alert alert-danger my-3">{{error}}</p>
+    {% endfor %}
+    {% endif %}
+ 
+    <input type="submit" value="Submit" class="btn btn-primary mt-2">
+</form>
+{% endblock left-content %}
+
+{% block right-content %}
+<h4 class="text-center mb-3">
+    <u>List of Candidates</u>
+</h4>
+{% endblock right-content %}
+
+

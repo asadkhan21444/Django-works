@@ -1,0 +1,54 @@
+{% extends "app/base.html" %}
+
+{% block title %}Login{% endblock %}
+
+{% block content %}
+<div class="max-w-md mx-auto mt-10 p-6 bg-gray-800 rounded-lg shadow-md">
+    <h2 class="text-2xl font-bold text-center text-white mb-6">Login to your account</h2>
+    
+    <form action="{% url 'login' %}" method="post" class="space-y-6" novalidate>
+        {% csrf_token %}
+        
+        <!-- Email field -->
+        <div class="mb-4">
+            <label for="email" class="block text-sm font-medium text-white">Email</label>
+            <input type="email" name="email" id="email"
+                class="block w-full mt-1 border border-gray-600 rounded-md shadow-sm bg-gray-700 p-2 text-white"
+                placeholder="Enter your email" required>
+        </div>
+
+        <!-- Password field -->
+        <div class="mb-4">
+            <label for="password" class="block text-sm font-medium text-white">Password</label>
+            <input type="password" name="password" id="password"
+                class="block w-full mt-1 border border-gray-600 rounded-md shadow-sm bg-gray-700 p-2 text-white"
+                placeholder="Enter your password" required>
+        </div>
+
+        <button type="submit" class="w-full bg-blue-500 text-white py-2 rounded-lg hover:bg-blue-600">
+            Login
+        </button>
+    </form>
+
+    <!-- Forgot password link -->
+    <div class="text-center mt-4">
+        <a href="{% url 'password_reset' %}" class="text-sm text-rose-400 hover:underline">
+            Forgot your password?
+        </a>
+    </div>
+
+    <!-- Divider -->
+    <div class="flex items-center my-6">
+        <div class="flex-grow border-t border-gray-400"></div>
+        <span class="mx-4 text-sm text-gray-300">Or</span>
+        <div class="flex-grow border-t border-gray-400"></div>
+    </div>
+
+    <!-- Register link -->
+    <div class="text-center">
+        <p class="text-sm text-gray-400">Don't have an account?
+            <a href="{% url 'register' %}" class="text-rose-400 hover:underline">Register Now</a>
+        </p>
+    </div>
+</div>
+{% endblock %}

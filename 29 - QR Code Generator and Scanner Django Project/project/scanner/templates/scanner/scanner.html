@@ -1,0 +1,31 @@
+{% extends "core/base.html" %}
+{% block title %} Scan QR{% endblock title %}
+
+{% block content %}
+<div class="center-container">
+    <div class="container">
+        <h1>Scan QR Code</h1>
+        <form action="{% url 'scan_qr' %}" method="post" enctype="multipart/form-data" class="fade-in">
+            {% csrf_token %}
+            <div class="form-group">
+                <input type="text" name="mobile_number"
+                placeholder="Enter 10-digits mobile number"
+                required pattern="\d{10}" title="Please enter exactly 10 digits">
+            </div>
+            <div class="form-group">
+                <input type="file" name="qr_image" accept="image/*" id="qr-input"
+                required>
+                <small>Upload QR code image to scan</small>
+            </div>
+            <button type="submit">Scan QR Code</button>
+        </form>
+        
+        {% if scan_result %}
+        <div class="message success mt-2 fade-in">
+            <h3>Scan Result</h3>
+            <p>{{ results }}</p>
+        </div>
+        {% endif %}
+    </div>
+</div>
+{% endblock content %}

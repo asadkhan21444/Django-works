@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+
+{% load static %} 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web</title>
+    <link rel="stylesheet" href="{% static 'app/css/style.css'%}">
+</head>
+<body>
+    <h1> {{name}} with static files</h1>
+    
+    <img src="{% static 'app/images/img.png.jpg'%}" alt="aws" width="200px">
+    <form action="">
+        <input type="button" value="click me" onclick="disp()"/>
+    </form>
+
+    <script src="{% static 'app/js/scripts.js'%}"></script>
+</body>
+</html>

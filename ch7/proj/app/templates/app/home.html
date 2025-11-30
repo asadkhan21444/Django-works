@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+</head>
+<body>
+    {% comment %} <h2>variables</h2> {% endcomment %}
+    {% comment %} <h1>WEB</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Est voluptatibus <br> officia iste aut vitae consectetur dolore nulla ipsam blanditiis fugit.</p>
+     <h1> Example 1 - of variable</h1>
+    <h2> name:{{na}}</h2>
+    <h2>duration:{{du}}</h2>
+    <h2>seats:{{se}}</h2> {% endcomment %}
+    {% comment %} ///////////////////////////////////////////////// {% endcomment %}
+    
+    
+    {% comment %} <h2> Filters </h2>
+    <h2>Name: {{name|upper}}</h2>
+    <h2>Desc: {{desc|truncatewords:3}}</h2>
+    <h2>Name: {{name|upper|truncatewords:3}}</h2>
+    <h2>Name: {{name|lower}}</h2>
+    <h2>Name: {{name|capfirst}}</h2>
+    <h2>Name: {{name|default:""}}</h2>
+    <h2>Name: {{name|length}}</h2>
+    <h2>Name: {{name|slice:"2"}}</h2>
+    <h2>Name: {{name|truncatechars:3}}</h2> {% endcomment %}
+
+    {% comment %} ///////////////////////////////////////////////// {% endcomment %}
+    {% comment %} DATE TIME FORMFT {% endcomment %}
+    {% comment %} <h2>Datetime</h2>
+    <h3>DATETIME: {{dt}}</h3>
+    <h3>{{dt|date:'D d M Y'}}</h3>
+    <h3>{{dt|time}}</h3>
+    <h3>{{dt|time:'H:i'}}</h3>
+    <h3>{{dt|date:'SHORT_DATE_FORMAT'}}</h3>
+    <h3>{{dt|time:'TIME_FORMAT'}}</h3> {% endcomment %}
+    
+    {% comment %} ///////////////////////////////////////////// {% endcomment %}
+
+    {% comment %} <h1>FLOTING </h1>
+    <h2>{{p1}}</h2>
+    <h2>{{p2}}</h2>
+    <h2>{{p3}}</h2>
+    <h2>{{p4}}</h2> {% endcomment %}
+{% comment %} 
+    <h1>FLOTING FORMAT</h1>
+    <h2>{{p1|floatformat}}</h2>
+    <h2>{{p2|floatformat}}</h2>
+    <h2>{{p3|floatformat}}</h2>
+    <h2>{{p4|floatformat}}</h2>
+
+    <h2>{{p1|floatformat:2}}</h2>
+    <h2>{{p2|floatformat:3}}</h2>
+    <h2>{{p3|floatformat:2}}</h2>
+    <h2>{{p4|floatformat:3}}</h2>
+
+    <h1>roundup</h1>
+    <h2>{{p1|floatformat:0}}</h2>
+    <h2>{{p2|floatformat:0}}</h2>
+    <h2>{{p3|floatformat:0}}</h2>
+    <h2>{{p4|floatformat:0}}</h2> {% endcomment %}
+{% comment %} ///////////////////////////////////////////// {% endcomment %}
+{% comment %} 
+<h1> IF TAG -1</h1>
+{% if name %}
+<p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Non, consequatur?</p>
+{% endif %} {% endcomment %}
+
+
+{% comment %} <h1> IF TAG -2</h1>
+{% if name %}
+<p>Lorem ipsum dolor {{name}}   sit, amet consectetur adipisicing elit. Non, consequatur?</p>
+{% endif %} {% endcomment %}
+{% comment %} '''''''''''''''''''''''''''''''''''''''''''''''' {% endcomment %}
+{% comment %} <h1> IF TAG -3</h1>
+{% if name and seat %}
+<p>Lorem ipsum dolor {{name}}   sit, amet consectetur {{seat}}adipisicing elit. Non, consequatur?</p>
+{% endif %}  {% endcomment %}
+{% comment %} ................................................... {% endcomment %}
+
+{% comment %} <h1> IF TAG -4</h1>
+{% if name or seat %}
+<p>Lorem ipsum dolor {{name}}   sit, amet {{seat}}consectetur adipisicing elit. Non, consequatur?</p>
+{% endif %}  {% endcomment %}
+
+{% comment %} ..................................................... {% endcomment %}
+
+{% comment %} <h1> IF TAG -2</h1>
+{% if not name %}
+<p>Lorem ipsum dolor {{name}}   sit, amet consectetur adipisicing elit. Non, consequatur?</p>
+{% endif %}  {% endcomment %}
+
+
+{% comment %} ...........CONDITION................ {% endcomment %}
+{% comment %} <h1>Conditions</h1>
+{% if name == 'Djankgo' %}
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis, eum.</p>
+{% elif name == 'Django' %}
+<h3>dfafadfadsfdasf</h3>
+{% else %}
+<h3>name: not found</h3>
+{% endif %}
+ {% endcomment %}
+
+
+{% comment %} .........FOR LOOP TAGS ....... {% endcomment %}
+
+{% comment %} <H1>FOR LOOP TAGS</H1>
+<ul>
+
+    {% for name in names %}
+    <li>{{name}}</li>
+    {% endfor %} 
+</ul> {% endcomment %}
+
+{% comment %} ...... complex data example {% endcomment %}
+<h1>complex data</h1>
+<h1>{{student.stu1}}</h1>
+<h1>{{student.stu2}}</h1>
+<h1>{{student.stu3}}</h1>
+<h1>{{student.stu4}}</h1>
+
+<h1>{{student.stu1.name}}</h1>
+<h1>{{student.stu2.roll}}</h1>
+<h1>{{student.stu3.name}}</h1>
+
+
+
+
+
+</body>
+</html>

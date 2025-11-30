@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'app/css/style.css'%}">
+    {% block title %}{% endblock title %}
+
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="/home">Home</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/index">Index</a></li>
+        <li><a href="/dj">Django</a></li>
+        <li><a href="/py">Python</a></li>
+        </ul>
+    </nav>
+    <hr>
+     
+{% block hero %}
+{% include "hero.html" %}
+{% endblock hero %}
+
+     {% include "components/navbar.html" %}
+      {% comment %} {% block hero %}{% endblock hero %} {% endcomment %}
+      {% block content %}{% endblock content %}
+      {% block Footer %} This is Footer{% endblock Footer %}
+</body>
+</html>

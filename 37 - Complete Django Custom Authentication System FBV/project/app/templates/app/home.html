@@ -1,0 +1,34 @@
+{% extends "app/base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% comment %} <!--
+{% block content %}
+<div class="max-w-md mx-auto mt-10 p-6 bg-white rounded-lg shadow-md">
+    <h1 class="text-3xl font-bold text-center text-gray-800 mb-6">Welcome to Auth System</h1>
+    
+    {% if user.is_authenticated %}
+        <p class="text-center text-gray-600 mb-4">Hello, {{ user.username }}!</p>
+        <div class="text-center">
+            <a href="{% url 'customer_dashboard' %}" class="bg-blue-500 text-white px-6 py-2 rounded-lg hover:bg-blue-600">
+                Go to Dashboard
+            </a>
+        </div>
+    {% else %}
+        <p class="text-center text-gray-600 mb-4">Please login or register to continue.</p>
+        <div class="flex gap-4 justify-center">
+            <a href="{% url 'login' %}" class="bg-green-500 text-white px-6 py-2 rounded-lg hover:bg-green-600">
+                Login
+            </a>
+            <a href="{% url 'register' %}" class="bg-blue-500 text-white px-6 py-2 rounded-lg hover:bg-blue-600">
+                Register
+            </a>
+        </div>
+    {% endif %}
+</div>
+{% endblock %}
+--> {% endcomment %}
+
+{% block content %} 
+<h1 class="text-center mt-5 font bold">Home Page</h1>
+{% endblock content %}

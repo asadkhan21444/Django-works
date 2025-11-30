@@ -1,0 +1,16 @@
+{
+  "name": "project-above-topic",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+ "scripts": {
+  "dev": "npx tailwindcss -i ./project/core/static/core/css/input.css -o ./project/core/static/core/css/main.css --watch"
+},
+
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^3.4.18"
+  }
+}

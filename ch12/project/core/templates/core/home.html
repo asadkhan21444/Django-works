@@ -1,0 +1,26 @@
+{% extends "core/base.html" %}
+{% load django_bootstrap5 %}
+
+{% block title %} HOME PAGE{% endblock title %}
+
+{% block content %} 
+<h1> this home html file</h1>
+<button type="button" class="btn btn-primary">Primary</button>
+<button type="button" class="btn btn-secondary">Secondary</button>
+<button type="button" class="btn btn-success">Success</button>
+<button type="button" class="btn btn-danger">Danger</button>
+<button type="button" class="btn btn-warning">Warning</button>
+<button type="button" class="btn btn-info">Info</button>
+<button type="button" class="btn btn-light">Light</button>
+<button type="button" class="btn btn-dark">Dark</button>
+
+<button type="button" class="btn btn-link">Link</button>
+{% bootstrap_button button_type="submit" content="OK" %}
+  {% bootstrap_button button_type="reset" content="Cancel" %}
+{% endblock content %}
+
+{% block about %} 
+
+{% endblock about %}
+
+{% block Footer %} this is the footer {% endblock Footer %}

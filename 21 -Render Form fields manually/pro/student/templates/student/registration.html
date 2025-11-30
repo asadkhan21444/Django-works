@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- complete form at one -->
+    {% comment %} <h1>Student Registration</h1>
+    <form action="">{{form}}</form> {% endcomment %}
+
+    <!--  form  Field by Field -->
+        {% comment %} <form action="">
+        First Name: {{form.first_name}} <br><br>
+        Last Name: {{form.last_name}}
+        </form> {% endcomment %}
+
+
+        <!-- From lable & Input by lable & Input-->
+
+         {% comment %} <form action="">
+            {{form.first_name.label_tag}} {{form.first_name}} <br><br>
+            {{form.last_name.label_tag }} {{form.last_name}}
+    </form> {% endcomment %}
+
+
+    {% comment %}/////////////////////////////////////////////////  {% endcomment %}
+
+
+    <form action="">
+
+        <label for="">{{form.first_name}}</label> <br> <br>
+        <label for="">{{form.last_name}}</label>
+    </form>
+</body>
+</html>

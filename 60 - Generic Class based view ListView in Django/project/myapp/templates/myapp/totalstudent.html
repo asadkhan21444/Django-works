@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {% for stu in students %}
+    <h3>
+        {{ stu.name}}
+        {{ stu.roll}}
+        {{ stu.course}}
+    </h3>
+    {% endfor %}
+    <hr>
+     {% for dj_stu in django_student %}
+    <h3>
+        {{ dj_stu.name}}
+        {{ dj_stu.roll}}
+        {{ dj_stu.course}}
+    </h3>
+    {% endfor %}
+</html>

@@ -1,0 +1,31 @@
+{% extends "core/base.html" %}
+
+{% block title %}Home{% endblock title %}
+
+{% block content %}
+<div class="text-center py-16 bg-blue-50 rounded-lg shadow-md">
+    <h1 class="text-5xl font-bold text-blue-600 mb-4">Welcome to MySite</h1>
+    <p class="max-w-2xl mx-auto text-gray-700 text-lg leading-relaxed">
+        One-click website maintenance mode with Django & Tailwind CSS. Fast, secure, and fully responsive.
+    </p>
+    <a href="{% url 'contact' %}" class="mt-6 inline-block bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition">
+        Contact Us
+    </a>
+</div>
+
+<!-- Features Section -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
+    <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+        <h2 class="text-xl font-bold mb-2">Fast</h2>
+        <p>Optimized performance for all users with minimal load times.</p>
+    </div>
+    <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+        <h2 class="text-xl font-bold mb-2">Secure</h2>
+        <p>Built with Django security best practices and safe coding.</p>
+    </div>
+    <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+        <h2 class="text-xl font-bold mb-2">Responsive</h2>
+        <p>Works beautifully on desktops, tablets, and mobile devices.</p>
+    </div>
+</div>
+{% endblock content %}
